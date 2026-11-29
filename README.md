@@ -138,6 +138,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 [HIP-4](https://hyperliquid.gitbook.io/hyperliquid-docs/hyperliquid-improvement-proposals-hips/hip-4-outcome-markets) outcome markets have been live on mainnet since May 2026.
 
 - [Perpex Predictions](https://perpex.co/predictions) - HIP-4 prediction markets with live odds, paid in USDC.
+- [Hyperodds](https://usehyperodds.com) - Trading console for HIP-4 markets from every deployer, with fair lines and prices after fees.
 - [Outcome](https://outcome.xyz) - Prediction market frontend for HIP-4 markets on crypto, sports and more.
 - [Parabolic](https://hip4.ag) - HIP-4 trading frontend with sports, crypto, stocks and macro markets.
 - [Stratium](https://markets.stratium.xyz/hyperliquid) - Prediction market interface for HIP-4 and Polymarket markets.
