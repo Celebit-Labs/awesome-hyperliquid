@@ -114,6 +114,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [DefiLlama](https://defillama.com/protocol/hyperliquid) - Volume, fees, revenue and builder-code revenue by interface.
 - [HyperEVMScan](https://hyperevmscan.io) - Etherscan-family explorer for HyperEVM.
 - [HypurrScan](https://hypurrscan.io) - HyperCore explorer with HIP-3, builder and auction pages.
+- [PolyEase Charts](https://chats.polyease.app/) - Browser-based Hyperliquid charting, multi-chart layouts, technical indicators, and wallet trade analysis.
 
 ## Wallet trackers
 
