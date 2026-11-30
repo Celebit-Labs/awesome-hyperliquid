@@ -160,13 +160,13 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [hyperliquid (nktkas)](https://github.com/nktkas/hyperliquid) - TypeScript SDK for Node, Deno, Bun and browsers.
 - [hypersdk](https://github.com/infinitefield/hypersdk) - Rust SDK, referenced by the official docs.
 - [CCXT](https://github.com/ccxt/ccxt) - Unified multi-exchange trading library with a Hyperliquid integration.
+- [exchange-api-checks](https://github.com/takinanton/exchange-api-checks) - Runnable checks of the live Hyperliquid API covering served candle intervals and fills filtering by dex.
 - [Hummingbot](https://github.com/hummingbot/hummingbot) - Open-source market-making framework with Hyperliquid connectors.
 - [Hydromancer](https://hydromancer.xyz) - REST, WebSocket, order book and historical Hyperliquid data.
 - [Ironflow](https://ironflow.sh) - REST, SQL and MCP access to Hyperliquid fills, liquidations and funding from its own nodes.
 - [TikTape](https://tiktape.xyz) - Hyperliquid OHLCV history API past the 5000-candle limit.
 - [Hyperliquid testnet](https://app.hyperliquid-testnet.xyz) - Official testnet app with faucet funds.
 - [senpi-plugin](https://github.com/Senpi-ai/senpi-plugin) - Read-only Hyperliquid research tools for Claude Code, Codex and Cursor; needs a Senpi sign-in.
-- [exchange-api-checks](https://github.com/takinanton/exchange-api-checks) - Scripts that check what the live Hyperliquid API returns against what SDKs assume.
 
 ## Learning
 
