@@ -6,10 +6,13 @@ A curated list of Hyperliquid trading apps, mobile apps, copy trading, bots, ana
 
 Every entry is live, states Hyperliquid support on its own site and was active in 2026.
 
-Last review: 2026-11-19. Contributions welcome, see [Contributing](#contributing).
+Last review: 2026-11-25. Contributions welcome, see [Contributing](#contributing).
+
+⭐ Star this repo to get updates when new Hyperliquid tools are added.
 
 ## Contents
 
+- [Recently added](#recently-added)
 - [How to choose a Hyperliquid app](#how-to-choose-a-hyperliquid-app)
 - [Official](#official)
 - [Trading apps](#trading-apps)
@@ -25,6 +28,11 @@ Last review: 2026-11-19. Contributions welcome, see [Contributing](#contributing
 - [Developer tools](#developer-tools)
 - [Learning](#learning)
 - [Risk and safety](#risk-and-safety)
+
+## Recently added
+
+- 2026-11-25: [Ironflow](#developer-tools), [HL Risk Watch](#wallet-trackers), [LabelYX](#wallet-trackers), [Ownbit](#wallets), [senpi-plugin](#developer-tools), [TikTape](#developer-tools).
+- 2026-11-20: [AlphaYou](#copy-trading), [PerpGuard](#trading-bots).
 
 ## How to choose a Hyperliquid app
 
@@ -49,10 +57,12 @@ Web frontends and terminals that trade on Hyperliquid, most of them through buil
 
 - [Perpex](https://perpex.co) - Self-custodial Hyperliquid app for perps, HIP-3 markets, wallet analysis, copy trading and rule-based bots.
 - [Based](https://based.one) - Self-custodial app for Hyperliquid perps, spot and prediction markets.
+- [chaotic.markets](https://www.chaotic.markets/hyperliquid) - Buy baskets of spot xStocks in one signed batch from your own wallet.
 - [Dreamcash](https://dreamcash.xyz) - Self-custodial Hyperliquid app for perps, spot and HIP-3 markets.
 - [Hyperdash](https://hyperdash.com) - Trading platform and analytics for Hyperliquid markets and traders.
 - [Insilico Terminal](https://insilicoterminal.com) - Order and execution management terminal that connects to Hyperliquid.
 - [Lit](https://www.lit.trade) - Hyperliquid trading terminal with on-chart orders and multi-chart layouts.
+- [Prow](https://prowdex.com) - Non-custodial app for Hyperliquid, Aster and Lighter perps, with bots and prediction markets.
 - [pvp.trade](https://pvp.trade) - Telegram bot for trading Hyperliquid perps inside group chats.
 - [trade.xyz](https://app.trade.xyz) - Trading interface for HIP-3 markets such as stocks and commodities.
 
@@ -71,6 +81,7 @@ Web frontends and terminals that trade on Hyperliquid, most of them through buil
 Wallets with built-in Hyperliquid perps or HyperEVM support.
 
 - [MetaMask](https://metamask.io/perps) - EVM wallet with in-app perps that trade through Hyperliquid.
+- [Ownbit](https://ownbit.io/en/hyperevm-multisig-wallet/) - Self-custody HyperEVM wallet for HYPE and ERC-20 tokens, with QR offline signing and on-chain multisig.
 - [Phantom](https://phantom.com/perpetual-futures) - Multichain wallet with Hyperliquid-powered perps and HyperEVM support.
 - [Rabby](https://rabby.io) - EVM wallet with HyperEVM built in, recommended in the Hyperliquid docs.
 - [Trust Wallet](https://trustwallet.com/perps) - Self-custody wallet with native Hyperliquid perps.
@@ -83,8 +94,10 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [AlphaYou](https://app.alphayou.net/hyperliquid-copy-trading) - Ranks Hyperliquid traders and mirrors a chosen wallet through a trade-only agent.
 - [Arco](https://arco.so) - Screener of active Hyperliquid traders with automated trade mirroring.
 - [Coinpilot](https://coinpilot.com) - Mobile app for copying Hyperliquid perp traders.
+- [DarkTrade](https://darktrade.ai/copy-trading) - Copy or mimic tracked Hyperliquid whales from your own account with a trade-only key.
 - [Dexly](https://dexly.trade) - Self-custodial Hyperliquid interface with copy trading and risk limits.
 - [Farao](https://getfarao.com) - Self-custodial mobile app for copying positions on Hyperliquid.
+- [hypercopy](https://www.hypercopy.co/) - Telegram bot and web terminal that copies Hyperliquid perps traders through a trade-only agent key.
 - [Hyperdash Copytrade](https://hyperdash.com/copytrading) - Copy ranked Hyperliquid traders from the Hyperdash platform.
 
 ## Trading bots
@@ -93,8 +106,10 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [Bitsgap](https://bitsgap.com/crypto-trading-bot/hyperliquid) - Multi-exchange platform with grid and DCA bots for Hyperliquid.
 - [goodcryptoX](https://goodcrypto.app/hyperliquid-trading-bot/) - Trading app with Hyperliquid grid, DCA and trailing orders.
 - [Katoshi](https://katoshi.ai) - Hyperliquid automation with webhooks, TradingView alerts and scripted triggers.
+- [Nyria](https://nyria.io/automate/tradingview-to-hyperliquid) - Turns TradingView, Discord and Telegram alerts into Hyperliquid perp orders, with free paper trading.
 - [PerpGuard](https://perpguard.com) - Trade-only agent that trims leveraged Hyperliquid positions before liquidation.
 - [Senpi](https://senpi.ai) - Agent that runs Hyperliquid strategies from templates or plain-language prompts.
+- [Signalview](https://www.signalview.xyz) - Hosted AI agents that trade scored Hyperliquid perp signals through trade-only agent keys.
 - [WunderTrading](https://wundertrading.com/en/hyperliquid-trading-bot) - Multi-exchange platform with Hyperliquid grid, DCA and signal bots.
 
 ## Analytics and explorers
@@ -105,11 +120,14 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [DefiLlama](https://defillama.com/protocol/hyperliquid) - Volume, fees, revenue and builder-code revenue by interface.
 - [HyperEVMScan](https://hyperevmscan.io) - Etherscan-family explorer for HyperEVM.
 - [HypurrScan](https://hypurrscan.io) - HyperCore explorer with HIP-3, builder and auction pages.
+- [Z Market Lab](https://zmarketlab.com) - Live funding rates, spreads and open interest across Hyperliquid and other exchanges.
 
 ## Wallet trackers
 
 - [CoinGlass whale tracker](https://www.coinglass.com/hyperliquid) - Large-position monitoring and alerts for Hyperliquid.
+- [HL Risk Watch](https://hl-risk-watch.pages.dev/) - Watch-only liquidation distance and funding drain for any public Hyperliquid address.
 - [HyperTracker](https://hypertracker.io) - Wallet and whale tracker with position feeds and an API.
+- [LabelYX](https://labelyx.xyz) - Free wallet tracker with PnL, win rate, net deposits, positions and liquidation distance.
 - [Nansen](https://www.nansen.ai/hyperliquid) - Wallet labels and smart-money tracking for Hyperliquid.
 
 ## HIP-3 markets
@@ -127,6 +145,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 [HIP-4](https://hyperliquid.gitbook.io/hyperliquid-docs/hyperliquid-improvement-proposals-hips/hip-4-outcome-markets) outcome markets have been live on mainnet since May 2026.
 
 - [Perpex Predictions](https://perpex.co/predictions) - HIP-4 prediction markets with live odds, paid in USDC.
+- [Hyperodds](https://usehyperodds.com) - Trading console for HIP-4 markets from every deployer, with fair lines and prices after fees.
 - [Outcome](https://outcome.xyz) - Prediction market frontend for HIP-4 markets on crypto, sports and more.
 - [Parabolic](https://hip4.ag) - HIP-4 trading frontend with sports, crypto, stocks and macro markets.
 - [Stratium](https://markets.stratium.xyz/hyperliquid) - Prediction market interface for HIP-4 and Polymarket markets.
@@ -147,12 +166,19 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [Hyperliquid API](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api) - Official info, exchange and WebSocket endpoints.
 - [hyperliquid-python-sdk](https://github.com/hyperliquid-dex/hyperliquid-python-sdk) - Official Python SDK for trading and data.
 - [hyperliquid (nktkas)](https://github.com/nktkas/hyperliquid) - TypeScript SDK for Node, Deno, Bun and browsers.
+- [Hyperliquid JavaScript SDK (Siebly)](https://siebly.io/sdk/hyperliquid/javascript/tutorial) - Node.js and TypeScript SDK for REST and WebSockets, with proxy support and automatic reconnect and resubscribe.
 - [hypersdk](https://github.com/infinitefield/hypersdk) - Rust SDK, referenced by the official docs.
 - [CCXT](https://github.com/ccxt/ccxt) - Unified multi-exchange trading library with a Hyperliquid integration.
+- [exchange-api-checks](https://github.com/takinanton/exchange-api-checks) - Runnable checks of the live Hyperliquid API covering served candle intervals and fills filtering by dex.
+- [hip3-oracle-guard](https://github.com/imokokok/hip3-oracle-guard) - Read-only TypeScript guard library for HIP-3 deployer oracles: staleness, deviation, bounds, off-hours and halt checks.
 - [Hummingbot](https://github.com/hummingbot/hummingbot) - Open-source market-making framework with Hyperliquid connectors.
 - [Hydromancer](https://hydromancer.xyz) - REST, WebSocket, order book and historical Hyperliquid data.
+- [Hypr Markets](https://app.hypr.markets/hyperliquid-white-label) - No-code white-label Hyperliquid trading terminal with your own domain and builder fee.
+- [Ironflow](https://ironflow.sh) - REST, SQL and MCP access to Hyperliquid fills, liquidations and funding from its own nodes.
+- [SQD Portal](https://sqd.dev/learn/hyperliquid-perps-data/) - HTTP API for querying historical and live HyperCore fills by market, wallet, or block range.
+- [TikTape](https://tiktape.xyz) - Hyperliquid OHLCV history API past the 5000-candle limit.
 - [Hyperliquid testnet](https://app.hyperliquid-testnet.xyz) - Official testnet app with faucet funds.
-- [hip3-oracle-guard](https://github.com/imokokok/hip3-oracle-guard) - Read-only TypeScript guard library for HIP-3 deployer oracles: staleness, deviation, bounds, off-hours and halt checks.
+- [senpi-plugin](https://github.com/Senpi-ai/senpi-plugin) - Read-only Hyperliquid research tools for Claude Code, Codex and Cursor; needs a Senpi sign-in.
 
 ## Learning
 
@@ -174,4 +200,8 @@ Check custody, fees and copy rules on each product's own pages before connecting
 
 Additions and fixes are welcome. Read the [contribution guidelines](CONTRIBUTING.md) first: one entry per pull request, a live product that states Hyperliquid support on its own site, and a neutral description.
 
-If this list helped you, a star helps others find it.
+If this list helped you, a star helps others find it. Listed projects can add this badge to their README:
+
+```markdown
+[![Listed in Awesome Hyperliquid](https://awesome.re/mentioned-badge.svg)](https://github.com/Celebit-Labs/awesome-hyperliquid)
+```
