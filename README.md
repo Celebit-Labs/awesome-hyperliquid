@@ -99,6 +99,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [Farao](https://getfarao.com) - Self-custodial mobile app for copying positions on Hyperliquid.
 - [hypercopy](https://www.hypercopy.co/) - Telegram bot and web terminal that copies Hyperliquid perps traders through a trade-only agent key.
 - [Hyperdash Copytrade](https://hyperdash.com/copytrading) - Copy ranked Hyperliquid traders from the Hyperdash platform.
+- [Kopicat](https://kopi.cat/copy-trading/) - Non-custodial Hyperliquid copy trading for main and HIP-3 perps with tail/fade, drawdown stops, leverage caps.
 - [Mirrorly](https://portal.mirrorly.xyz/leaderboard) - Self-custodial cross-exchange copy trading for Hyperliquid perps with curated leaderboards and risk controls.
 
 ## Trading bots
