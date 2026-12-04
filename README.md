@@ -132,6 +132,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [HyperTracker](https://hypertracker.io) - Wallet and whale tracker with position feeds and an API.
 - [LabelYX](https://labelyx.xyz) - Free wallet tracker with PnL, win rate, net deposits, positions and liquidation distance.
 - [Nansen](https://www.nansen.ai/hyperliquid) - Wallet labels and smart-money tracking for Hyperliquid.
+- [RektCheck](https://roastmytrade.com) - Read-only Hyperliquid wallet auditor for PnL curves, fee drag, and position alerts.
 
 ## HIP-3 markets
 
