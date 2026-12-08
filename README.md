@@ -131,6 +131,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 ## Wallet trackers
 
 - [CoinGlass whale tracker](https://www.coinglass.com/hyperliquid) - Large-position monitoring and alerts for Hyperliquid.
+- [HL Fee Journal](https://quixyl-eng.github.io/hl-journal/) - Client-side journal that splits Hyperliquid PnL into gross, fees and funding.
 - [HL Risk Watch](https://hl-risk-watch.pages.dev/) - Watch-only liquidation distance and funding drain for any public Hyperliquid address.
 - [HyperTracker](https://hypertracker.io) - Wallet and whale tracker with position feeds and an API.
 - [LabelYX](https://labelyx.xyz) - Free wallet tracker with PnL, win rate, net deposits, positions and liquidation distance.
