@@ -195,6 +195,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [Builder codes](https://hyperliquid.gitbook.io/hyperliquid-docs/trading/builder-codes) - How frontends attach a builder fee to orders.
 - [Margining and liquidations](https://hyperliquid.gitbook.io/hyperliquid-docs/trading/liquidations) - Cross and isolated margin and the liquidation process.
 - [Galaxy Research: Hyperliquid's L1 begins to find its footing](https://www.galaxy.com/insights/research/hyperliquids-l1-begins-to-find-its-footing) - HyperEVM adoption and the CoreWriter link.
+- [Huginai: Hyperliquid funding carry on paper](https://huginai.com/blog/hyperliquid-funding-carry-2026.html) - Sixty-day funding carry test with fees, slippage and a kill rule.
 
 ## Risk and safety
 
