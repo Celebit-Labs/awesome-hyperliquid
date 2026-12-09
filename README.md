@@ -114,6 +114,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [PerpGuard](https://perpguard.com) - Trade-only agent that trims leveraged Hyperliquid positions before liquidation.
 - [Senpi](https://senpi.ai) - Agent that runs Hyperliquid strategies from templates or plain-language prompts.
 - [Signalview](https://www.signalview.xyz) - Hosted AI agents that trade scored Hyperliquid perp signals through trade-only agent keys.
+- [Vesper by SypherScore](https://sypherscore.com/entropy-trading-bot) - Non-custodial browser market-making bot for Entropy on Hyperliquid HIP-3 markets.
 - [WunderTrading](https://wundertrading.com/en/hyperliquid-trading-bot) - Multi-exchange platform with Hyperliquid grid, DCA and signal bots.
 
 ## Analytics and explorers
