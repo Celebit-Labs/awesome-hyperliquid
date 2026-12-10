@@ -188,6 +188,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [Vike Data](https://vike.io/data/hyperliquid) - Remote MCP server and agent skills for Hyperliquid cohort positioning, liquidation levels and wallet profiles.
 - [Hyperliquid testnet](https://app.hyperliquid-testnet.xyz) - Official testnet app with faucet funds.
 - [senpi-plugin](https://github.com/Senpi-ai/senpi-plugin) - Read-only Hyperliquid research tools for Claude Code, Codex and Cursor; needs a Senpi sign-in.
+- [JENSEN HyperEVM RPC](https://jensen.meme/rpc) - Dedicated HyperEVM (Chain 999) JSON-RPC endpoints paid via prepaid USDC with eth_bigBlockGasPrice and eth_getLogs support.
 
 ## Learning
 
