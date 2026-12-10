@@ -120,6 +120,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 
 - [Perpex Markets](https://perpex.co/markets/funding-rates) - Hourly Hyperliquid funding rates compared with Binance and Bybit, plus open interest per market.
 - [ASXN Hyperscreener](https://hyperscreener.asxn.xyz) - Dashboard for perps, spot, HIP-3, HyperEVM, revenue and builder codes.
+- [Chain Almanac](https://chainalmanac.com/tools/funding-rates) - Hourly funding on Hyperliquid, Binance and Bybit, with per-asset history and CSV downloads.
 - [CoinGlass liquidation map](https://www.coinglass.com/hyperliquid-liquidation-map) - Liquidation levels for large Hyperliquid positions.
 - [Corvan](https://corvan.trade/hyperliquid) - Hyperliquid liquidation heatmaps, funding rates, open interest, and wallet positioning, with read-only MCP access.
 - [Crypto Alpha Scanner](https://cipherhouse-hq.github.io/crypto-alpha-scanner/hyperliquid.html) - Hyperliquid vs Binance perpetual funding-rate arbitrage + client-side Polymarket Gamma API bid/ask spread scanner.
