@@ -159,6 +159,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 
 ## HyperEVM DeFi
 
+- [decay](https://pathdecay.org) - Weekly 3x volatility-decay USDC vaults settled from HyperCore mark prices bridged via HyperEVM.
 - [Felix](https://www.usefelix.xyz) - CDP stablecoin feUSD and lending vaults.
 - [HyperLend](https://hyperlend.finance) - Pooled lending and borrowing markets.
 - [HyperSwap](https://hyperswap.exchange) - V2 and V3 AMM.
