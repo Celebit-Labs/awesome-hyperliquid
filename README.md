@@ -154,8 +154,8 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [Hyperodds](https://usehyperodds.com) - Trading console for HIP-4 markets from every deployer, with fair lines and prices after fees.
 - [Outcome](https://outcome.xyz) - Prediction market frontend for HIP-4 markets on crypto, sports and more.
 - [Parabolic](https://hip4.ag) - HIP-4 trading frontend with sports, crypto, stocks and macro markets.
-- [Stratium](https://markets.stratium.xyz/hyperliquid) - Prediction market interface for HIP-4 and Polymarket markets.
 - [Slay Predict](https://www.slay.money) - One app for HIP-4 and Polymarket markets that compares both order books on shared events.
+- [Stratium](https://markets.stratium.xyz/hyperliquid) - Prediction market interface for HIP-4 and Polymarket markets.
 
 ## HyperEVM DeFi
 
