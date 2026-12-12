@@ -67,6 +67,7 @@ Web frontends and terminals that trade on Hyperliquid, most of them through buil
 - [Prow](https://prowdex.com) - Non-custodial app for Hyperliquid, Aster and Lighter perps, with bots and prediction markets.
 - [pvp.trade](https://pvp.trade) - Telegram bot for trading Hyperliquid perps inside group chats.
 - [trade.xyz](https://app.trade.xyz) - Trading interface for HIP-3 markets such as stocks and commodities.
+- [TradingStation](https://tradingstation.tg/) - Hyperliquid perpetuals terminal for Telegram with a web preview, trading analytics, and StationPoints rewards.
 
 ## Mobile apps
 
