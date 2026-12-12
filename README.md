@@ -96,6 +96,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [AlphaYou](https://app.alphayou.net/hyperliquid-copy-trading) - Ranks Hyperliquid traders and mirrors a chosen wallet through a trade-only agent.
 - [Arco](https://arco.so) - Screener of active Hyperliquid traders with automated trade mirroring.
 - [Coinpilot](https://coinpilot.com) - Mobile app for copying Hyperliquid perp traders.
+- [CryptoTrading-Desktop](https://github.com/KandyYe/CryptoTrading-Desktop) - Open-source local desktop app with Hyperliquid copy trading, grid and DCA bots, and trade review.
 - [DarkTrade](https://darktrade.ai/copy-trading) - Copy or mimic tracked Hyperliquid whales from your own account with a trade-only key.
 - [Dexly](https://dexly.trade) - Self-custodial Hyperliquid interface with copy trading and risk limits.
 - [Farao](https://getfarao.com) - Self-custodial mobile app for copying positions on Hyperliquid.
