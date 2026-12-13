@@ -127,6 +127,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [Corvan](https://corvan.trade/hyperliquid) - Hyperliquid liquidation heatmaps, funding rates, open interest, and wallet positioning, with read-only MCP access.
 - [Crypto Alpha Scanner](https://cipherhouse-hq.github.io/crypto-alpha-scanner/hyperliquid.html) - Hyperliquid vs Binance perpetual funding-rate arbitrage + client-side Polymarket Gamma API bid/ask spread scanner.
 - [DefiLlama](https://defillama.com/protocol/hyperliquid) - Volume, fees, revenue and builder-code revenue by interface.
+- [FundingRadar](https://funding.monis.dpdns.org) - Live perpetual funding-rate arbitrage scanner comparing Hyperliquid against Binance, Bybit, Lighter, dYdX, Aster, and Bitget with open-interest filtering, fee-adjusted 7d net APR, and read-only MCP access.
 - [HyperEVMScan](https://hyperevmscan.io) - Etherscan-family explorer for HyperEVM.
 - [HypurrScan](https://hypurrscan.io) - HyperCore explorer with HIP-3, builder and auction pages.
 - [PolyLens](https://polylens-zeta.vercel.app/hyperliquid-tax-export) - Hyperliquid perpetuals tax CSV exporter and unrealized loss harvest scanner.
