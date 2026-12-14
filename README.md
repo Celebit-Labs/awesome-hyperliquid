@@ -130,6 +130,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [HyperEVMScan](https://hyperevmscan.io) - Etherscan-family explorer for HyperEVM.
 - [HypurrScan](https://hypurrscan.io) - HyperCore explorer with HIP-3, builder and auction pages.
 - [PolyLens](https://polylens-zeta.vercel.app/hyperliquid-tax-export) - Hyperliquid perpetuals tax CSV exporter and unrealized loss harvest scanner.
+- [PerpMeter](https://perpmeter.com) - Dashboard of profitable Hyperliquid trader positioning for SOL and BTC, split by cohort.
 - [Z Market Lab](https://zmarketlab.com) - Live funding rates, spreads and open interest across Hyperliquid and other exchanges.
 
 ## Wallet trackers
