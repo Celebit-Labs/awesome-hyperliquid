@@ -102,7 +102,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [Farao](https://getfarao.com) - Self-custodial mobile app for copying positions on Hyperliquid.
 - [hypercopy](https://www.hypercopy.co/) - Telegram bot and web terminal that copies Hyperliquid perps traders through a trade-only agent key.
 - [Hyperdash Copytrade](https://hyperdash.com/copytrading) - Copy ranked Hyperliquid traders from the Hyperdash platform.
-- [HyperWhale](https://app.hyperwhale.xyz) - Non-custodial Hyperliquid Smart Money radar and 1-click Copy/Counter terminal that filters out HFT/MM churn wallets using EIP-712 trade-only agent keys.
+- [HyperWhale](https://app.hyperwhale.xyz) - Non-custodial Hyperliquid wallet radar and copy or counter-trade terminal using trade-only agent keys.
 - [Kopicat](https://kopi.cat/copy-trading/) - Non-custodial Hyperliquid copy trading for main and HIP-3 perps with tail/fade, drawdown stops, leverage caps.
 - [Mirrorly](https://portal.mirrorly.xyz/leaderboard) - Self-custodial cross-exchange copy trading for Hyperliquid perps with curated leaderboards and risk controls.
 
