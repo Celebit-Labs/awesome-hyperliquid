@@ -182,6 +182,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 
 ## Developer tools
 
+- [AgentCoffeeBreak](https://agentcoffeebreak.com) - Threshold alerts for AI agents on Hyperliquid prices, funding rates and wallet margin ratios.
 - [Hyperliquid API](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api) - Official info, exchange and WebSocket endpoints.
 - [hyperliquid-python-sdk](https://github.com/hyperliquid-dex/hyperliquid-python-sdk) - Official Python SDK for trading and data.
 - [hyperliquid (nktkas)](https://github.com/nktkas/hyperliquid) - TypeScript SDK for Node, Deno, Bun and browsers.
