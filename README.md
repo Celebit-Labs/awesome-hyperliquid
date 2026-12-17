@@ -133,7 +133,8 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [FundingRadar](https://funding.monis.dpdns.org) - Compares Hyperliquid funding rates and open interest with other exchanges, with an API and MCP server.
 - [HyperEVMScan](https://hyperevmscan.io) - Etherscan-family explorer for HyperEVM.
 - [HypurrScan](https://hypurrscan.io) - HyperCore explorer with HIP-3, builder and auction pages.
-- [PolyLens](https://polylens-zeta.vercel.app/hyperliquid-tax-export) - Hyperliquid perpetuals tax CSV exporter and unrealized loss harvest scanner.
+- [PolyLens](https://polylens-zeta.vercel.app/hyperliquid-tax-export) - Hyperliquid perpetuals tax CSV exporter and unrealized loss...
+- [Velquent](https://velquent.com) - Live alerts for large perpetual moves and open interest changes.
 - [Z Market Lab](https://zmarketlab.com) - Live funding rates, spreads and open interest across Hyperliquid and other exchanges.
 
 ## Wallet trackers
