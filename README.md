@@ -137,6 +137,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [I4BC.QUANT](https://quant.i4bc.com) - Read-only funding-rate API and spread board comparing Hyperliquid with dYdX, MEXC and Jupiter.
 - [PolyLens](https://polylens-zeta.vercel.app/hyperliquid-tax-export) - Hyperliquid perpetuals tax CSV exporter and unrealized loss harvest scanner.
 - [Z Market Lab](https://zmarketlab.com) - Live funding rates, spreads and open interest across Hyperliquid and other exchanges.
+- [PerpTool](https://perptool.com/zh-cn) - 无广告免登录加密货币永续合约与美股代币工具站：含 [Hyperliquid 巨鲸与聪明钱雷达](https://perptool.com/zh-cn/tools/hyperliquid-whales)、OKX/币安/Hyperliquid 手续费对比、做空美股反向 ETF 磨损计算器与期权最大痛点。
 
 ## Wallet trackers
 
