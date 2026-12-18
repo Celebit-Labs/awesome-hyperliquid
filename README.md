@@ -102,12 +102,14 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [Farao](https://getfarao.com) - Self-custodial mobile app for copying positions on Hyperliquid.
 - [hypercopy](https://www.hypercopy.co/) - Telegram bot and web terminal that copies Hyperliquid perps traders through a trade-only agent key.
 - [Hyperdash Copytrade](https://hyperdash.com/copytrading) - Copy ranked Hyperliquid traders from the Hyperdash platform.
+- [HyperWhale](https://app.hyperwhale.xyz) - Non-custodial Hyperliquid wallet radar and copy or counter-trade terminal using trade-only agent keys.
 - [Kopicat](https://kopi.cat/copy-trading/) - Non-custodial Hyperliquid copy trading for main and HIP-3 perps with tail/fade, drawdown stops, leverage caps.
 - [Mirrorly](https://portal.mirrorly.xyz/leaderboard) - Self-custodial cross-exchange copy trading for Hyperliquid perps with curated leaderboards and risk controls.
 
 ## Trading bots
 
 - [Perpex Algo Bots](https://perpex.co/algo-bots) - Rule-based Hyperliquid strategies with public paper results for every trade.
+- [Algorithmex](https://algorithmex.ai) - Strategy tests with 12 checks and bots that trade on your own Hyperliquid account.
 - [Bitsgap](https://bitsgap.com/crypto-trading-bot/hyperliquid) - Multi-exchange platform with grid and DCA bots for Hyperliquid.
 - [goodcryptoX](https://goodcrypto.app/hyperliquid-trading-bot/) - Trading app with Hyperliquid grid, DCA and trailing orders.
 - [Katoshi](https://katoshi.ai) - Hyperliquid automation with webhooks, TradingView alerts and scripted triggers.
@@ -123,12 +125,16 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [Perpex Markets](https://perpex.co/markets/funding-rates) - Hourly Hyperliquid funding rates compared with Binance and Bybit, plus open interest per market.
 - [ASXN Hyperscreener](https://hyperscreener.asxn.xyz) - Dashboard for perps, spot, HIP-3, HyperEVM, revenue and builder codes.
 - [Chain Almanac](https://chainalmanac.com/tools/funding-rates) - Hourly funding on Hyperliquid, Binance and Bybit, with per-asset history and CSV downloads.
+- [CipherHouse Tax History Export](https://taxhistory.ratingplay.cc) - Exports Hyperliquid fills, funding and ledger history as Koinly, CoinTracker and Awaken CSVs.
+- [Codex Scan](https://scan.codex.io/hyperevm) - HyperEVM block explorer with decoded contract calls, token transfers and swaps.
 - [CoinGlass liquidation map](https://www.coinglass.com/hyperliquid-liquidation-map) - Liquidation levels for large Hyperliquid positions.
 - [Corvan](https://corvan.trade/hyperliquid) - Hyperliquid liquidation heatmaps, funding rates, open interest, and wallet positioning, with read-only MCP access.
 - [Crypto Alpha Scanner](https://cipherhouse-hq.github.io/crypto-alpha-scanner/hyperliquid.html) - Hyperliquid vs Binance perpetual funding-rate arbitrage + client-side Polymarket Gamma API bid/ask spread scanner.
 - [DefiLlama](https://defillama.com/protocol/hyperliquid) - Volume, fees, revenue and builder-code revenue by interface.
+- [FundingRadar](https://funding.monis.dpdns.org) - Compares Hyperliquid funding rates and open interest with other exchanges, with an API and MCP server.
 - [HyperEVMScan](https://hyperevmscan.io) - Etherscan-family explorer for HyperEVM.
 - [HypurrScan](https://hypurrscan.io) - HyperCore explorer with HIP-3, builder and auction pages.
+- [I4BC.QUANT](https://quant.i4bc.com) - Read-only funding-rate API and spread board comparing Hyperliquid with dYdX, MEXC and Jupiter.
 - [PolyLens](https://polylens-zeta.vercel.app/hyperliquid-tax-export) - Hyperliquid perpetuals tax CSV exporter and unrealized loss harvest scanner.
 - [Z Market Lab](https://zmarketlab.com) - Live funding rates, spreads and open interest across Hyperliquid and other exchanges.
 
@@ -140,8 +146,10 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [Hyperliquid Whale Radar CLI](https://github.com/pjrpjr/hyperliquid-whale-radar-cli) - Zero-dependency CLI tracking live Hyperliquid Mainnet top-PnL whales, open perp positions, and mirror sizing.
 - [HyperTracker](https://hypertracker.io) - Wallet and whale tracker with position feeds and an API.
 - [Hypurrfolio](https://hypurrfolio.xyz/) - Zero-backend, watch-only Hyperliquid portfolio dashboard covering spot, perps, vaults, staking, and rewards.
+- [Kabal Whales](https://t.me/kabalwhalesbot) - Free Telegram bot that DMs every fill on up to 20 Hyperliquid wallets.
 - [LabelYX](https://labelyx.xyz) - Free wallet tracker with PnL, win rate, net deposits, positions and liquidation distance.
 - [Nansen](https://www.nansen.ai/hyperliquid) - Wallet labels and smart-money tracking for Hyperliquid.
+- [PositionBar](https://positionbar.com) - Native macOS menu bar tracker for Hyperliquid perps, spot, staking, and vault positions.
 - [RektCheck](https://roastmytrade.com/whales) - Read-only Hyperliquid wallet directory and auditor for PnL curves, fee drag, and position alerts.
 - [Trade Copilot](https://tradecopilot.app/hyperliquid-discipline-report) - Free report on any public Hyperliquid address: revenge trading, sizing after losses, overtrading and fees.
 
@@ -184,15 +192,19 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [hyperliquid (nktkas)](https://github.com/nktkas/hyperliquid) - TypeScript SDK for Node, Deno, Bun and browsers.
 - [Hyperliquid JavaScript SDK (Siebly)](https://siebly.io/sdk/hyperliquid/javascript/tutorial) - Node.js and TypeScript SDK for REST and WebSockets, with proxy support and automatic reconnect and resubscribe.
 - [hypersdk](https://github.com/infinitefield/hypersdk) - Rust SDK, referenced by the official docs.
+- [AgentCoffeeBreak](https://agentcoffeebreak.com) - Threshold alerts for AI agents on Hyperliquid prices, funding rates and wallet margin ratios.
 - [bittensor-delta-neutral-hedge](https://github.com/pjrpjr/bittensor-delta-neutral-hedge) - Zero-dependency Python toolkit for 1:1 Hyperliquid TAO-PERP delta-neutral hedging and Finney Subtensor monitoring.
 - [CCXT](https://github.com/ccxt/ccxt) - Unified multi-exchange trading library with a Hyperliquid integration.
 - [cryptofeed402](https://cryptofeed402.site) - Hosted keyless MCP for Hyperliquid funding, open interest and HIP-3 stock perps, paid per call.
 - [DexPaprika](https://dexpaprika.com/api/hyperevm) - REST API and hosted MCP for HyperEVM DEX pools, swaps, token prices and OHLCV.
 - [exchange-api-checks](https://github.com/takinanton/exchange-api-checks) - Runnable checks of the live Hyperliquid API covering served candle intervals and fills filtering by dex.
 - [Fera Terra](https://feraterra.app) - Local C++23 order-book backtester and execution simulator for Hyperliquid perp bots.
+- [funding-arb](https://github.com/flatdelta/funding-arb) - Open-source cross-exchange funding rate arbitrage system with a native Hyperliquid client and signer.
+- [Holosol](https://holosol.xyz) - Pay-per-call HyperEVM JSON-RPC gateway over x402 v2 with no API keys.
 - [Hummingbot](https://github.com/hummingbot/hummingbot) - Open-source market-making framework with Hyperliquid connectors.
 - [Hydromancer](https://hydromancer.xyz) - REST, WebSocket, order book and historical Hyperliquid data.
 - [Hyperliquid Perps Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/hyperliquid-perps-research-mcp) - MCP server for Hyperliquid perp metadata, candles and funding history.
+- [hyperliquid-trading-tools](https://github.com/SpicySOB/hyperliquid-trading-tools) - Open-source Python CLI that compares Hyperliquid perp funding with other venues.
 - [Hypr Markets](https://app.hypr.markets/hyperliquid-white-label) - No-code white-label Hyperliquid trading terminal with your own domain and builder fee.
 - [Ironflow](https://ironflow.sh) - REST, SQL and MCP access to Hyperliquid fills, liquidations and funding from its own nodes.
 - [SQD Portal](https://sqd.dev/learn/hyperliquid-perps-data/) - HTTP API for querying historical and live HyperCore fills by market, wallet, or block range.
