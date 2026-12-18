@@ -63,6 +63,7 @@ Web frontends and terminals that trade on Hyperliquid, most of them through buil
 - [Hyperdash](https://hyperdash.com) - Trading platform and analytics for Hyperliquid markets and traders.
 - [Insilico Terminal](https://insilicoterminal.com) - Order and execution management terminal that connects to Hyperliquid.
 - [KERF](https://kerfdesk.app) - Local Rust execution desk for Hyperliquid with Smart Maker, Anti-Snipe, TCA and VPS mode.
+- [Kurai](https://kurai.trade) - Non-custodial Hyperliquid terminal in the browser, plus a P&L journal for any address.
 - [Lit](https://www.lit.trade) - Hyperliquid trading terminal with on-chart orders and multi-chart layouts.
 - [Prow](https://prowdex.com) - Non-custodial app for Hyperliquid, Aster and Lighter perps, with bots and prediction markets.
 - [pvp.trade](https://pvp.trade) - Telegram bot for trading Hyperliquid perps inside group chats.
