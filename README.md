@@ -125,7 +125,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 ## Analytics and explorers
 
 - [Perpex Markets](https://perpex.co/markets/funding-rates) - Hourly Hyperliquid funding rates compared with Binance and Bybit, plus open interest per market.
-- [Poly-Edge Funding Scanner](https://bgdnkor.github.io/poly-edge/) - Open-source client-side Hyperliquid live funding-rate & OI anomaly scanner with a companion Telegram alert bot ().
+- [Poly-Edge Funding Scanner](https://bgdnkor.github.io/poly-edge/) - Open-source client-side Hyperliquid live funding-rate & OI anomaly scanner with a companion Telegram alert bot (`@Mageckindel_bot`).
 - [ASXN Hyperscreener](https://hyperscreener.asxn.xyz) - Dashboard for perps, spot, HIP-3, HyperEVM, revenue and builder codes.
 - [Chain Almanac](https://chainalmanac.com/tools/funding-rates) - Hourly funding on Hyperliquid, Binance and Bybit, with per-asset history and CSV downloads.
 - [CipherHouse Tax History Export](https://taxhistory.ratingplay.cc) - Exports Hyperliquid fills, funding and ledger history as Koinly, CoinTracker and Awaken CSVs.
