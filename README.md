@@ -195,6 +195,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [Hyperliquid JavaScript SDK (Siebly)](https://siebly.io/sdk/hyperliquid/javascript/tutorial) - Node.js and TypeScript SDK for REST and WebSockets, with proxy support and automatic reconnect and resubscribe.
 - [hypersdk](https://github.com/infinitefield/hypersdk) - Rust SDK, referenced by the official docs.
 - [AgentCoffeeBreak](https://agentcoffeebreak.com) - Threshold alerts for AI agents on Hyperliquid prices, funding rates and wallet margin ratios.
+- [Bitpont](https://www.bitpont.com/developers/hyperliquid/) - Hyperliquid API for resolving market IDs, reading order book depth and preparing unsigned orders.
 - [bittensor-delta-neutral-hedge](https://github.com/pjrpjr/bittensor-delta-neutral-hedge) - Zero-dependency Python toolkit for 1:1 Hyperliquid TAO-PERP delta-neutral hedging and Finney Subtensor monitoring.
 - [CCXT](https://github.com/ccxt/ccxt) - Unified multi-exchange trading library with a Hyperliquid integration.
 - [cryptofeed402](https://cryptofeed402.site) - Hosted keyless MCP for Hyperliquid funding, open interest and HIP-3 stock perps, paid per call.
