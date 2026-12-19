@@ -100,6 +100,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [CryptoTrading-Desktop](https://github.com/KandyYe/CryptoTrading-Desktop) - Open-source local desktop app with Hyperliquid copy trading, grid and DCA bots, and trade review.
 - [DarkTrade](https://darktrade.ai/copy-trading) - Copy or mimic tracked Hyperliquid whales from your own account with a trade-only key.
 - [Dexly](https://dexly.trade) - Self-custodial Hyperliquid interface with copy trading and risk limits.
+- [DexTrading](https://dextrading.com/copy-trade/hyperliquid) - Copies a Hyperliquid trader, or a group when several agree, through a trade-only key.
 - [Farao](https://getfarao.com) - Self-custodial mobile app for copying positions on Hyperliquid.
 - [hypercopy](https://www.hypercopy.co/) - Telegram bot and web terminal that copies Hyperliquid perps traders through a trade-only agent key.
 - [Hyperdash Copytrade](https://hyperdash.com/copytrading) - Copy ranked Hyperliquid traders from the Hyperdash platform.
