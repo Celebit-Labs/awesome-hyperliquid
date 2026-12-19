@@ -113,6 +113,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [Algorithmex](https://algorithmex.ai) - Strategy tests with 12 checks and bots that trade on your own Hyperliquid account.
 - [Bitsgap](https://bitsgap.com/crypto-trading-bot/hyperliquid) - Multi-exchange platform with grid and DCA bots for Hyperliquid.
 - [goodcryptoX](https://goodcrypto.app/hyperliquid-trading-bot/) - Trading app with Hyperliquid grid, DCA and trailing orders.
+- [HyperLadder](https://hyperladder.com/) - No-code grid, DCA and TWAP bots for Hyperliquid spot, with free simulation.
 - [Katoshi](https://katoshi.ai) - Hyperliquid automation with webhooks, TradingView alerts and scripted triggers.
 - [Nyria](https://nyria.io/automate/tradingview-to-hyperliquid) - Turns TradingView, Discord and Telegram alerts into Hyperliquid perp orders, with free paper trading.
 - [PerpGuard](https://perpguard.com) - Trade-only agent that trims leveraged Hyperliquid positions before liquidation.
