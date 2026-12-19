@@ -187,6 +187,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [Project X](https://www.prjx.com) - Concentrated-liquidity AMM.
 - [Unit](https://hyperunit.xyz) - Deposit and withdraw BTC, ETH, SOL and more as Hyperliquid spot tokens.
 - [Valantis](https://www.valantis.xyz) - Liquid staking token stHYPE and the STEX AMM.
+- [veX](https://ve.exchange) - Marketplace for buying and selling veNFT positions from HyperEVM ve(3,3) exchanges.
 
 ## Developer tools
 
