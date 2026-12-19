@@ -140,6 +140,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [PolyLens](https://polylens-zeta.vercel.app/hyperliquid-tax-export) - Hyperliquid perpetuals tax CSV exporter and unrealized loss harvest scanner.
 - [Z Market Lab](https://zmarketlab.com) - Live funding rates, spreads and open interest across Hyperliquid and other exchanges.
 
+- [QuantEdge Perp Funding & Basis Radar](https://stylefuse.top/funding/) — Live annualized funding APR, mark-vs-oracle basis, and open interest scanner across 235+ Hyperliquid perpetuals with an [open-source zero-dependency Python CLI](https://github.com/Tomsabay/crypto-perp-funding-arb-radar) and pay-per-call x402/MCP API.
 ## Wallet trackers
 
 - [CoinGlass whale tracker](https://www.coinglass.com/hyperliquid) - Large-position monitoring and alerts for Hyperliquid.
