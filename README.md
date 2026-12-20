@@ -128,7 +128,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [ASXN Hyperscreener](https://hyperscreener.asxn.xyz) - Dashboard for perps, spot, HIP-3, HyperEVM, revenue and builder codes.
 - [Chain Almanac](https://chainalmanac.com/tools/funding-rates) - Hourly funding on Hyperliquid, Binance and Bybit, with per-asset history and CSV downloads.
 - [CipherHouse Tax History Export](https://taxhistory.ratingplay.cc) - Exports Hyperliquid fills, funding and ledger history as Koinly, CoinTracker and Awaken CSVs.
-- [QuantEdge 2026 Tax & PnL Exporter](https://bgdnkor.github.io/local-tools/tax-2026.html) — Free 100% browser-side Hyperliquid & Polymarket 2026 tax CSV exporter (IRS Form 8949 + Koinly Universal CSV) with full  pagination (>10k fills) and  payments, zero signup/API keys.
+- [QuantEdge 2026 Tax & PnL Exporter](https://bgdnkor.github.io/local-tools/tax-2026.html) - Free 100% browser-side Hyperliquid & Polymarket 2026 tax CSV exporter (IRS Form 8949 + Koinly Universal CSV) with full `userFillsByTime` pagination (>10k fills) and `userFunding` payments, zero signup/API keys.
 - [Codex Scan](https://scan.codex.io/hyperevm) - HyperEVM block explorer with decoded contract calls, token transfers and swaps.
 - [CoinGlass liquidation map](https://www.coinglass.com/hyperliquid-liquidation-map) - Liquidation levels for large Hyperliquid positions.
 - [Corvan](https://corvan.trade/hyperliquid) - Hyperliquid liquidation heatmaps, funding rates, open interest, and wallet positioning, with read-only MCP access.
