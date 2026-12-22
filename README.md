@@ -111,6 +111,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 
 - [Perpex Algo Bots](https://perpex.co/algo-bots) - Rule-based Hyperliquid strategies with public paper results for every trade.
 - [Algorithmex](https://algorithmex.ai) - Strategy tests with 12 checks and bots that trade on your own Hyperliquid account.
+- [Anello](https://anello.app) - Grid, DCA and DCA+Grid bots for Hyperliquid spot with backtests, plus a trading terminal.
 - [Bitsgap](https://bitsgap.com/crypto-trading-bot/hyperliquid) - Multi-exchange platform with grid and DCA bots for Hyperliquid.
 - [goodcryptoX](https://goodcrypto.app/hyperliquid-trading-bot/) - Trading app with Hyperliquid grid, DCA and trailing orders.
 - [HyperLadder](https://hyperladder.com/) - No-code grid, DCA and TWAP bots for Hyperliquid spot, with free simulation.
