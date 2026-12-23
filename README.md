@@ -153,6 +153,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [Nansen](https://www.nansen.ai/hyperliquid) - Wallet labels and smart-money tracking for Hyperliquid.
 - [PositionBar](https://positionbar.com) - Native macOS menu bar tracker for Hyperliquid perps, spot, staking, and vault positions.
 - [RektCheck](https://roastmytrade.com/whales) - Read-only Hyperliquid wallet directory and auditor for PnL curves, fee drag, and position alerts.
+- [Shovel Research](https://shovel-research.com) - A free Hyperliquid whale board, wallet checker and Telegram alerts.
 - [Trade Copilot](https://tradecopilot.app/hyperliquid-discipline-report) - Free report on any public Hyperliquid address: revenge trading, sizing after losses, overtrading and fees.
 - [TrueHold](https://www.truehold.xyz/track/hyperliquid) - Portfolio tracker reading Hyperliquid positions, PnL and funding by address, alongside other wallets and exchanges.
 
