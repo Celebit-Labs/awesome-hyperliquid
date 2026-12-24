@@ -137,6 +137,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [DefiLlama](https://defillama.com/protocol/hyperliquid) - Volume, fees, revenue and builder-code revenue by interface.
 - [FundingRadar](https://funding.monis.dpdns.org) - Compares Hyperliquid funding rates and open interest with other exchanges, with an API and MCP server.
 - [HyperEVMScan](https://hyperevmscan.io) - Etherscan-family explorer for HyperEVM.
+- [HyperPodium](https://hyperpodium.xyz) - Ranks Hyperliquid traders and bots on risk, with trader pages, alerts and copy trading.
 - [HypurrScan](https://hypurrscan.io) - HyperCore explorer with HIP-3, builder and auction pages.
 - [I4BC.QUANT](https://quant.i4bc.com) - Read-only funding-rate API and spread board comparing Hyperliquid with dYdX, MEXC and Jupiter.
 - [PolyHypeLedger](https://polyhype-ledger.hype-support.workers.dev) - Exports Hyperliquid fills and funding as tax CSVs for Koinly, CoinTracker and Awaken.
