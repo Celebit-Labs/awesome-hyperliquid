@@ -106,6 +106,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [HyperWhale](https://app.hyperwhale.xyz) - Non-custodial Hyperliquid wallet radar and copy or counter-trade terminal using trade-only agent keys.
 - [Kopicat](https://kopi.cat/copy-trading/) - Non-custodial Hyperliquid copy trading for main and HIP-3 perps with tail/fade, drawdown stops, leverage caps.
 - [Mirrorly](https://portal.mirrorly.xyz/leaderboard) - Self-custodial cross-exchange copy trading for Hyperliquid perps with curated leaderboards and risk controls.
+- [StratiDex](https://stratidex.io) - Telegram bot for trading Hyperliquid crypto, stock and commodity perps, with wallet copy trading.
 
 ## Trading bots
 
