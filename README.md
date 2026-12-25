@@ -156,6 +156,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [LabelYX](https://labelyx.xyz) - Free wallet tracker with PnL, win rate, net deposits, positions and liquidation distance.
 - [Nansen](https://www.nansen.ai/hyperliquid) - Wallet labels and smart-money tracking for Hyperliquid.
 - [PositionBar](https://positionbar.com) - Native macOS menu bar tracker for Hyperliquid perps, spot, staking, and vault positions.
+- [Reflekt](https://reflekt.trade) - AI review of your Hyperliquid, Binance and Bybit trades that shows where you lose money.
 - [RektCheck](https://roastmytrade.com/whales) - Read-only Hyperliquid wallet directory and auditor for PnL curves, fee drag, and position alerts.
 - [SleuthXBT](https://sleuthxbt.com/tools/hyperliquid-whale-tracker) - Open positions, leverage and liquidation distance for any Hyperliquid address, in plain English.
 - [Trade Copilot](https://tradecopilot.app/hyperliquid-discipline-report) - Free report on any public Hyperliquid address: revenge trading, sizing after losses, overtrading and fees.
