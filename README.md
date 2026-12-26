@@ -150,6 +150,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [HL Fee Journal](https://quixyl-eng.github.io/hl-journal/) - Client-side journal that splits Hyperliquid PnL into gross, fees and funding.
 - [HL Risk Watch](https://hl-risk-watch.pages.dev/) - Watch-only liquidation distance and funding drain for any public Hyperliquid address.
 - [Hyperliquid Whale Radar CLI](https://github.com/pjrpjr/hyperliquid-whale-radar-cli) - Zero-dependency CLI tracking live Hyperliquid Mainnet top-PnL whales, open perp positions, and mirror sizing.
+- [HyperTape](https://ivaneremeev00.github.io/hypertape/) - Read-only Hyperliquid smart-money alerts, liquidation radar, custom watchlists in Telegram, and open-source CLI.
 - [HyperTracker](https://hypertracker.io) - Wallet and whale tracker with position feeds and an API.
 - [Hypurrfolio](https://hypurrfolio.xyz/) - Zero-backend, watch-only Hyperliquid portfolio dashboard covering spot, perps, vaults, staking, and rewards.
 - [Kabal Whales](https://t.me/kabalwhalesbot) - Free Telegram bot that DMs every fill on up to 20 Hyperliquid wallets.
