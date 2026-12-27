@@ -77,6 +77,7 @@ Web frontends and terminals that trade on Hyperliquid, most of them through buil
 - [Dexly](https://apps.apple.com/app/id6758043578) - Non-custodial mobile app for Hyperliquid perps and spot. iOS, Android.
 - [Dreamcash](https://apps.apple.com/app/id6748916424) - Self-custodial app for Hyperliquid perps, spot and HIP-3 markets. iOS, Android.
 - [Farao](https://apps.apple.com/app/farao/id6761135525) - Social copy trading app with perps settled on Hyperliquid. iOS, Android.
+- [Feel.cash](https://feel.cash) - Mobile stocks app for tokenized equities and Hyperliquid stock perps on iOS and Android.
 - [fomo](https://fomo.family) - Social crypto trading app with a Hyperliquid perps section. iOS, Android.
 
 ## Wallets
