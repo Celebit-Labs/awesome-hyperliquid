@@ -139,6 +139,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [HyperEVMScan](https://hyperevmscan.io) - Etherscan-family explorer for HyperEVM.
 - [HypurrScan](https://hypurrscan.io) - HyperCore explorer with HIP-3, builder and auction pages.
 - [I4BC.QUANT](https://quant.i4bc.com) - Read-only funding-rate API and spread board comparing Hyperliquid with dYdX, MEXC and Jupiter.
+- [PerpLog Hyperliquid PnL Calculator](https://perplog.app/tools/hyperliquid-pnl-calculator) - Calculates net PnL on Hyperliquid perps after protocol, deployer and builder fees.
 - [PolyHypeLedger](https://polyhype-ledger.hype-support.workers.dev) - Exports Hyperliquid fills and funding as tax CSVs for Koinly, CoinTracker and Awaken.
 - [PolyLens](https://polylens-zeta.vercel.app/hyperliquid-tax-export) - Hyperliquid perpetuals tax CSV exporter and unrealized loss harvest scanner.
 - [Z Market Lab](https://zmarketlab.com) - Live funding rates, spreads and open interest across Hyperliquid and other exchanges.
@@ -154,7 +155,6 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [Kabal Whales](https://t.me/kabalwhalesbot) - Free Telegram bot that DMs every fill on up to 20 Hyperliquid wallets.
 - [LabelYX](https://labelyx.xyz) - Free wallet tracker with PnL, win rate, net deposits, positions and liquidation distance.
 - [Nansen](https://www.nansen.ai/hyperliquid) - Wallet labels and smart-money tracking for Hyperliquid.
-- [PerpLog (perplog.app)](https://perplog.app/hyperliquid-wallet-check) - Shows closed-trade PnL after fees and attributable funding for a public Hyperliquid wallet.
 - [PositionBar](https://positionbar.com) - Native macOS menu bar tracker for Hyperliquid perps, spot, staking, and vault positions.
 - [RektCheck](https://roastmytrade.com/whales) - Read-only Hyperliquid wallet directory and auditor for PnL curves, fee drag, and position alerts.
 - [SleuthXBT](https://sleuthxbt.com/tools/hyperliquid-whale-tracker) - Open positions, leverage and liquidation distance for any Hyperliquid address, in plain English.
