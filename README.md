@@ -168,6 +168,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [Svel](https://svel.ratingplay.cc) - Read-only Hyperliquid copy-cost workbench and Cielo watchlist CSV importer.
 - [Trade Copilot](https://tradecopilot.app/hyperliquid-discipline-report) - Free report on any public Hyperliquid address: revenge trading, sizing after losses, overtrading and fees.
 - [TrueHold](https://www.truehold.xyz/track/hyperliquid) - Portfolio tracker reading Hyperliquid positions, PnL and funding by address, alongside other wallets and exchanges.
+- [WhaleRadar](https://whaleradar.com) - Positions and liquidation prices of the largest Hyperliquid wallets, with a track record for each.
 
 ## HIP-3 markets
 
