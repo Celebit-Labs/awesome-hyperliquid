@@ -79,6 +79,7 @@ Web frontends and terminals that trade on Hyperliquid, most of them through buil
 - [Farao](https://apps.apple.com/app/farao/id6761135525) - Social copy trading app with perps settled on Hyperliquid. iOS, Android.
 - [Feel.cash](https://feel.cash) - Mobile stocks app for tokenized equities and Hyperliquid stock perps on iOS and Android.
 - [fomo](https://fomo.family) - Social crypto trading app with a Hyperliquid perps section. iOS, Android.
+- [Zifra](https://zifra.ai) - Self-custodial iPhone wallet with swaps, Hyperliquid perps and AI chat, in TestFlight beta.
 
 ## Wallets
 
