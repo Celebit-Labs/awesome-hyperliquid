@@ -144,6 +144,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [HyperPodium](https://hyperpodium.xyz) - Ranks Hyperliquid traders and bots on risk, with trader pages, alerts and copy trading.
 - [HypurrScan](https://hypurrscan.io) - HyperCore explorer with HIP-3, builder and auction pages.
 - [I4BC.QUANT](https://quant.i4bc.com) - Read-only funding-rate API and spread board comparing Hyperliquid with dYdX, MEXC and Jupiter.
+- [Movo Market](https://movo.market/data/hyperliquid-whale-walls) - Free live Hyperliquid L2 whale wall scanner, 1h funding vs. Binance/Bybit arbitrage board, Coinbase Premium index, and MIT Python CLI.
 - [PerpLog Hyperliquid PnL Calculator](https://perplog.app/tools/hyperliquid-pnl-calculator) - Calculates net PnL on Hyperliquid perps after protocol, deployer and builder fees.
 - [PolyHypeLedger](https://polyhype-ledger.hype-support.workers.dev) - Exports Hyperliquid fills and funding as tax CSVs for Koinly, CoinTracker and Awaken.
 - [PolyLens](https://polylens-zeta.vercel.app/hyperliquid-tax-export) - Hyperliquid perpetuals tax CSV exporter and unrealized loss harvest scanner.
@@ -224,6 +225,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [Hummingbot](https://github.com/hummingbot/hummingbot) - Open-source market-making framework with Hyperliquid connectors.
 - [Hydromancer](https://hydromancer.xyz) - REST, WebSocket, order book and historical Hyperliquid data.
 - [Hyperliquid Perps Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/hyperliquid-perps-research-mcp) - MCP server for Hyperliquid perp metadata, candles and funding history.
+- [hyperliquid-l2-whale-monitor](https://github.com/movomarket/hyperliquid-l2-whale-monitor) - Zero-dependency MIT Python CLI for scanning live Hyperliquid L2 resting bid/ask whale walls and orderbook imbalance via the public Info API.
 - [hyperliquid-trading-tools](https://github.com/SpicySOB/hyperliquid-trading-tools) - Open-source Python CLI that compares Hyperliquid perp funding with other venues.
 - [Hypr Markets](https://app.hypr.markets/hyperliquid-white-label) - No-code white-label Hyperliquid trading terminal with your own domain and builder fee.
 - [Ironflow](https://ironflow.sh) - REST, SQL and MCP access to Hyperliquid fills, liquidations and funding from its own nodes.
