@@ -227,6 +227,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [hyperliquid-trading-tools](https://github.com/SpicySOB/hyperliquid-trading-tools) - Open-source Python CLI that compares Hyperliquid perp funding with other venues.
 - [Hypr Markets](https://app.hypr.markets/hyperliquid-white-label) - No-code white-label Hyperliquid trading terminal with your own domain and builder fee.
 - [Ironflow](https://ironflow.sh) - REST, SQL and MCP access to Hyperliquid fills, liquidations and funding from its own nodes.
+- [Sato Agent](https://github.com/satohubai/sato-agent) - Command-line kit with owner-set spending limits and Hyperliquid perps, which you switch on.
 - [SQD Portal](https://sqd.dev/learn/hyperliquid-perps-data/) - HTTP API for querying historical and live HyperCore fills by market, wallet, or block range.
 - [TikTape](https://tiktape.xyz) - Hyperliquid OHLCV history API past the 5000-candle limit.
 - [Vike Data](https://vike.io/data/hyperliquid) - Remote MCP server and agent skills for Hyperliquid cohort positioning, liquidation levels and wallet profiles.
