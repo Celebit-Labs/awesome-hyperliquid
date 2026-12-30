@@ -229,7 +229,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [hyperliquid-trading-tools](https://github.com/SpicySOB/hyperliquid-trading-tools) - Open-source Python CLI that compares Hyperliquid perp funding with other venues.
 - [Hypr Markets](https://app.hypr.markets/hyperliquid-white-label) - No-code white-label Hyperliquid trading terminal with your own domain and builder fee.
 - [Ironflow](https://ironflow.sh) - REST, SQL and MCP access to Hyperliquid fills, liquidations and funding from its own nodes.
-- [MarsEdge MCP](https://marsedge.vip/en/spread/mcp/) - Keyless Streamable HTTP MCP server, OpenAPI REST endpoints and open-source skill comparing live Hyperliquid and HIP-3 perp order books and hourly funding against 14 CEX and perp DEX venues, with 30-day spread percentiles.
+- [MarsEdge MCP](https://marsedge.vip/en/spread/mcp/) - Keyless MCP server and REST API comparing Hyperliquid and HIP-3 perp spreads and hourly funding.
 - [preddata-sdk](https://github.com/sardaukardsb/preddata-sdk) - Python client for replaying Hyperliquid L2 order books from Parquet archives.
 - [SQD Portal](https://sqd.dev/learn/hyperliquid-perps-data/) - HTTP API for querying historical and live HyperCore fills by market, wallet, or block range.
 - [TikTape](https://tiktape.xyz) - Hyperliquid OHLCV history API past the 5000-candle limit.
