@@ -228,6 +228,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [Hyperliquid Perps Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/hyperliquid-perps-research-mcp) - MCP server for Hyperliquid perp metadata, candles and funding history.
 - [hyperliquid-trading-tools](https://github.com/SpicySOB/hyperliquid-trading-tools) - Open-source Python CLI that compares Hyperliquid perp funding with other venues.
 - [Hypr Markets](https://app.hypr.markets/hyperliquid-white-label) - No-code white-label Hyperliquid trading terminal with your own domain and builder fee.
+- [Kabal Hyperliquid MCP](https://github.com/edceds/kabal-hyperliquid-mcp) - Free remote MCP server, no key: whale book by coin, any wallet's positions, liquidations, board and leaders.
 - [Ironflow](https://ironflow.sh) - REST, SQL and MCP access to Hyperliquid fills, liquidations and funding from its own nodes.
 - [preddata-sdk](https://github.com/sardaukardsb/preddata-sdk) - Python client for replaying Hyperliquid L2 order books from Parquet archives.
 - [SQD Portal](https://sqd.dev/learn/hyperliquid-perps-data/) - HTTP API for querying historical and live HyperCore fills by market, wallet, or block range.
