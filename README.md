@@ -121,6 +121,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [HyperLadder](https://hyperladder.com/) - No-code grid, DCA and TWAP bots for Hyperliquid spot, with free simulation.
 - [Katoshi](https://katoshi.ai) - Hyperliquid automation with webhooks, TradingView alerts and scripted triggers.
 - [MATS Trading](https://mats.trading/) - AI Traders that judge the market day and night and trade your own Hyperliquid account.
+- [Mira](https://mirafinance.xyz) - AI-first on-chain intelligence that finds consistent Hyperliquid traders and turns them into portfolios in your own account.
 - [Nyria](https://nyria.io/automate/tradingview-to-hyperliquid) - Turns TradingView, Discord and Telegram alerts into Hyperliquid perp orders, with free paper trading.
 - [PerpGuard](https://perpguard.com) - Trade-only agent that trims leveraged Hyperliquid positions before liquidation.
 - [Senpi](https://senpi.ai) - Agent that runs Hyperliquid strategies from templates or plain-language prompts.
