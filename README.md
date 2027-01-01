@@ -230,6 +230,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [Hypr Markets](https://app.hypr.markets/hyperliquid-white-label) - No-code white-label Hyperliquid trading terminal with your own domain and builder fee.
 - [Ironflow](https://ironflow.sh) - REST, SQL and MCP access to Hyperliquid fills, liquidations and funding from its own nodes.
 - [MarsEdge MCP](https://marsedge.vip/en/spread/mcp/) - Keyless MCP server and REST API comparing Hyperliquid and HIP-3 perp spreads and hourly funding.
+- [polyhype-tax-checker](https://github.com/jimmyhype/polyhype-tax-checker) - MIT Node.js CLI auditing Hyperliquid CSV exports and hourly funding bloat for tax prep.
 - [preddata-sdk](https://github.com/sardaukardsb/preddata-sdk) - Python client for replaying Hyperliquid L2 order books from Parquet archives.
 - [SQD Portal](https://sqd.dev/learn/hyperliquid-perps-data/) - HTTP API for querying historical and live HyperCore fills by market, wallet, or block range.
 - [TikTape](https://tiktape.xyz) - Hyperliquid OHLCV history API past the 5000-candle limit.
