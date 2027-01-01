@@ -160,6 +160,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [HyperTape](https://ivaneremeev00.github.io/hypertape/) - Read-only Hyperliquid smart-money alerts, liquidation radar, custom watchlists in Telegram, and open-source CLI.
 - [HyperTracker](https://hypertracker.io) - Wallet and whale tracker with position feeds and an API.
 - [Hypurrfolio](https://hypurrfolio.xyz/) - Zero-backend, watch-only Hyperliquid portfolio dashboard covering spot, perps, vaults, staking, and rewards.
+- [IsMarketUp](https://ismarketup.com/crypto-trading-journal) - Paid trading journal that imports Hyperliquid trades by public address and records volatility at entry.
 - [Kabal Whales](https://t.me/kabalwhalesbot) - Free Telegram bot that DMs every fill on up to 20 Hyperliquid wallets.
 - [LabelYX](https://labelyx.xyz) - Free wallet tracker with PnL, win rate, net deposits, positions and liquidation distance.
 - [Nansen](https://www.nansen.ai/hyperliquid) - Wallet labels and smart-money tracking for Hyperliquid.
