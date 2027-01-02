@@ -149,6 +149,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [PerpLog Hyperliquid PnL Calculator](https://perplog.app/tools/hyperliquid-pnl-calculator) - Calculates net PnL on Hyperliquid perps after protocol, deployer and builder fees.
 - [PolyHypeLedger](https://polyhype-ledger.hype-support.workers.dev) - Exports Hyperliquid fills and funding as tax CSVs for Koinly, CoinTracker and Awaken.
 - [PolyLens](https://polylens-zeta.vercel.app/hyperliquid-tax-export) - Hyperliquid perpetuals tax CSV exporter and unrealized loss harvest scanner.
+- [YikeBit Funding Rate Radar](https://yikebit.com/tools/funding) - Compares live Hyperliquid funding rates with OKX and Bitget and flags crowded positioning.
 - [Z Market Lab](https://zmarketlab.com) - Live funding rates, spreads and open interest across Hyperliquid and other exchanges.
 
 ## Wallet trackers
