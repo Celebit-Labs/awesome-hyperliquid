@@ -69,7 +69,7 @@ Web frontends and terminals that trade on Hyperliquid, most of them through buil
 - [Prow](https://prowdex.com) - Non-custodial app for Hyperliquid, Aster and Lighter perps, with bots and prediction markets.
 - [pvp.trade](https://pvp.trade) - Telegram bot for trading Hyperliquid perps inside group chats.
 - [trade.xyz](https://app.trade.xyz) - Trading interface for HIP-3 markets such as stocks and commodities.
-
+- [TrueNorth](https://truenorth.xyz) - Non-custodial desktop web terminal routing perpetual orders across Hyperliquid, Lighter, Ondo Perps and PopDEX with 0 basis points TrueNorth builder fee on Hyperliquid and PopDEX (exchange fees still apply), human-approved AI research, and a 58-tool read-only MCP server.
 ## Mobile apps
 
 - [Perpex](https://perpex.co/download) - Trade Hyperliquid perps and HIP-3 markets, analyze wallets and copy traders. [iOS](https://apps.apple.com/app/perpex/id6761027014), [Android](https://play.google.com/store/apps/details?id=com.celebit.perpex).
