@@ -235,6 +235,7 @@ Check custody, fees and copy rules on each product's own pages before connecting
 - [preddata-sdk](https://github.com/sardaukardsb/preddata-sdk) - Python client for replaying Hyperliquid L2 order books from Parquet archives.
 - [SQD Portal](https://sqd.dev/learn/hyperliquid-perps-data/) - HTTP API for querying historical and live HyperCore fills by market, wallet, or block range.
 - [TikTape](https://tiktape.xyz) - Hyperliquid OHLCV history API past the 5000-candle limit.
+- [tradingview-hyperliquid-webhook](https://github.com/pjrpjr/tradingview-hyperliquid-webhook) - Self-hosted Cloudflare Worker routing TradingView alerts to Hyperliquid with oracle-freeze guards.
 - [Vike Data](https://vike.io/data/hyperliquid) - Remote MCP server and agent skills for Hyperliquid cohort positioning, liquidation levels and wallet profiles.
 - [Hyperliquid testnet](https://app.hyperliquid-testnet.xyz) - Official testnet app with faucet funds.
 - [senpi-plugin](https://github.com/Senpi-ai/senpi-plugin) - Read-only Hyperliquid research tools for Claude Code, Codex and Cursor; needs a Senpi sign-in.
