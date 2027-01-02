@@ -60,6 +60,7 @@ Web frontends and terminals that trade on Hyperliquid, most of them through buil
 - [chaotic.markets](https://www.chaotic.markets/hyperliquid) - Buy baskets of spot xStocks in one signed batch from your own wallet.
 - [Dreamcash](https://dreamcash.xyz) - Self-custodial Hyperliquid app for perps, spot and HIP-3 markets.
 - [Equity Perps Desk](https://frog81341.github.io/equity-perps-desk/) - Open-source, non-custodial screener and order ticket for Hyperliquid HIP-3 markets.
+- [hxt](https://github.com/Aniara21/hxt) - Open-source command line tool for HIP-3 stock perps, with a keyless check for whole-position stops.
 - [Hyperdash](https://hyperdash.com) - Trading platform and analytics for Hyperliquid markets and traders.
 - [Insilico Terminal](https://insilicoterminal.com) - Order and execution management terminal that connects to Hyperliquid.
 - [KERF](https://kerfdesk.app) - Local Rust execution desk for Hyperliquid with Smart Maker, Anti-Snipe, TCA and VPS mode.
